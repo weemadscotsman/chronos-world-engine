@@ -1,0 +1,8 @@
+{
+  "name": "Chronos World Engine",
+  "description": "A stateful autoregressive video generation engine that creates a continuous, interactive world using Gemini Veo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
